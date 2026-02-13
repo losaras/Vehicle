@@ -15,7 +15,7 @@ public class Bus extends Vehicle implements PublicVehicle {
 
     @Override
     public void go() {
-        System.out.println("Автобус поехал с остановки");
+        System.out.println("Автобус поехал с остановки с максимальной скоростью - " + maxSpeed);
     }
 
     @Override

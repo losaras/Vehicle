@@ -7,7 +7,7 @@ public class Trolleybus extends Vehicle implements PublicVehicle{
     private int fareCost;
     private int capasity;
 
-    public Bus(int maxSpeed, int fareCost, int capasity) {
+    public Trolleybus(int maxSpeed, int fareCost, int capasity) {
         this.maxSpeed = maxSpeed;
         this.fareCost = fareCost;
         this.capasity = capasity;
@@ -15,7 +15,7 @@ public class Trolleybus extends Vehicle implements PublicVehicle{
 
     @Override
     public void go() {
-        System.out.println("Автобус поехал с остановки");
+        System.out.println("Троллейбус поехал с остановки с максимальной скоростью - " + maxSpeed);
     }
 
     @Override
