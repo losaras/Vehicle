@@ -4,13 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f8348b2-035f-4fbb-85b0-cc6c582917ab" name="Changes" comment="Added vehicle and PublicVehicle.">
-      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/FlyVehicle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/WarVehicle/FlyFighter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/WarVehicle/Tank.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/WarVehicle/WarVehicle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/Bus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/Bus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/Trolleybus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/Trolleybus.java" afterDir="false" />
+    <list default="true" id="7f8348b2-035f-4fbb-85b0-cc6c582917ab" name="Changes" comment="Added WarVehicle and bug fixes.">
+      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/SteamVehicle/Locomotive.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/SteamVehicle/SteamShip.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/Vehicle/SteamVehicle/SteamVehicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/PublicVehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Vehicle/publicVehicle/PublicVehicle.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,7 +67,14 @@
       <option name="project" value="LOCAL" />
       <updated>1770992724505</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Added WarVehicle and bug fixes.">
+      <created>1770993831309</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1770993831309</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -85,6 +90,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added vehicle and PublicVehicle." />
-    <option name="LAST_COMMIT_MESSAGE" value="Added vehicle and PublicVehicle." />
+    <MESSAGE value="Added WarVehicle and bug fixes." />
+    <option name="LAST_COMMIT_MESSAGE" value="Added WarVehicle and bug fixes." />
   </component>
 </project>
